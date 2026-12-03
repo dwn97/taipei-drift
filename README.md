@@ -228,8 +228,13 @@ python -m pytest                                          # the test suite
 python baseline/scripts/run_alto_navigator.py --synthetic # the camera navigator on a generated flight, no download
 ```
 
-The datasets are not in the repository: [`data/README.md`](data/README.md) says how to get Mid-Air, ALTO and the
-Tuniu flights. The laser study has its own environment: [`TRN/README.md`](TRN/README.md).
+The datasets are not distributed with the repository.
+Dataset descriptions and experimental setup are available in:
+
+- [Mid-Air — Visual-inertial navigation](vio/README.md)
+- [ALTO — Camera-based navigation](baseline/README.md)
+- [Tuniu — Real-flight evaluation](docs/real-flight.md)
+- [Terrain-referenced navigation](TRN/README.md)
 
 ## What is where
 
